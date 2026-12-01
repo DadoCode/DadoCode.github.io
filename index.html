@@ -443,11 +443,10 @@ a.cell:hover .go svg{transform:translate(3px,-3px)}
 .c-site{grid-column:span 4}
 .c-mol{grid-column:span 2;grid-row:span 2}
 .c-sql,.c-con{grid-column:span 2}
-.c-ten{grid-column:1/-1}
-.c-ten p{max-width:64ch}
+.c-ten,.c-agent{grid-column:span 3}
 .c-site{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:center}
 .c-site>div{display:flex;flex-direction:column;gap:10px}
-@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.c-site,.c-ten{grid-column:1/-1}.c-mol{grid-row:auto}.c-sql,.c-con,.c-mol{grid-column:span 1}.c-site{grid-template-columns:1fr}}
+@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.c-site,.c-ten,.c-agent{grid-column:1/-1}.c-mol{grid-row:auto}.c-sql,.c-con,.c-mol{grid-column:span 1}.c-site{grid-template-columns:1fr}}
 @media(max-width:600px){.bento{grid-template-columns:1fr}.c-sql,.c-con,.c-mol{grid-column:1/-1}}
 
 /* ── toolkit ─────────────────────────── */
@@ -987,10 +986,15 @@ body.map-open .dock{transform:translateY(140%)}
         <p>A neural network trained on 1,030 samples to model strength from mix composition and curing age, then used as a surrogate inside a constrained search for high-strength mixes within real engineering bounds.</p>
         <span class="go">Read the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </a>
-      <a class="cell c-ten rv" data-lens="ops data" href="https://github.com/DadoCode/Tenancy-contract-generator" target="_blank" rel="noopener">
-        <span class="f">Automation · Python</span><h4>Tenancy contracts that cannot go out half-filled</h4>
-        <p>Structured data in, a finished Word contract out. It fails loudly rather than silently: a missing field stops the run and names itself, so a legal document never leaves with a blank in it.</p>
-        <span class="go">Read the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      <a class="cell c-ten rv" data-lens="ops data" href="https://github.com/DadoCode/tenancy-contract-generator" target="_blank" rel="noopener">
+        <span class="f">Automation · JavaScript</span><h4>Tenancy contracts that cannot go out half-filled</h4>
+        <p>Each fact is entered once on a single page and checked before anything is made: a deposit over the legal limit stops the run, and amounts in words are generated from the figures so they cannot disagree. The result is a finished PDF. A missing field names itself, so a legal document never leaves with a blank in it.</p>
+        <span class="go">Read the write-up <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="cell c-agent rv" data-lens="ops data" href="https://github.com/DadoCode/instagram-content-agent" target="_blank" rel="noopener">
+        <span class="f">AI agent · Instagram</span><h4>A content agent that plans, designs and fact-checks, with a human deciding what goes live</h4>
+        <p>Every week an agent plans a set of posts, sources each claim, renders them from a design system and measures every slide for text collisions and contrast. Drafts arrive in a private review studio, and nothing publishes until a person approves an exact version.</p>
+        <span class="go">Read the write-up <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </a>
     </div>
   </div>
